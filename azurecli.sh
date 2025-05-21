@@ -27,7 +27,7 @@ az sql db create \
   --resource-group $RESOURCE_GROUP \
   --server $SQL_SERVER_NAME \
   --name $SQL_DB_NAME \
-  --service-objective S0
+  --service-objective S0 \
   --backup-storage-redundancy Local
 
 # 4. Set firewall rule to allow Azure services and your IP
