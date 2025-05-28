@@ -3,11 +3,11 @@
 # Variables - Customize these
 RESOURCE_GROUP="rg-database"
 LOCATION="brazilsouth"
-SQL_SERVER_NAME="rm55555"           # must be globally unique
+SQL_SERVER_NAME="rm552603"
 SQL_ADMIN_USER="admin_fiap"
 SQL_ADMIN_PASS="StrongP@ssword123"
 SQL_DB_NAME="extremedb"
-IP_ADDRESS="0.0.0.0"   # Optional - use your IP or 0.0.0.0 to allow all (not recommended)
+IP_ADDRESS="0.0.0.0"
 
 # 1. Create resource group (if it doesn't exist)
 az group create \
